@@ -86,6 +86,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/classroom-dee/codingProblems/tree/master/0146-lru-cache) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0460-lfu-cache](https://github.com/classroom-dee/codingProblems/tree/master/0460-lfu-cache) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/classroom-dee/codingProblems/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
@@ -99,6 +100,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/classroom-dee/codingProblems/tree/master/1486-find-the-distance-value-between-two-arrays) |
 | [2210-find-target-indices-after-sorting-array](https://github.com/classroom-dee/codingProblems/tree/master/2210-find-target-indices-after-sorting-array) |
 ## Sorting
@@ -118,6 +120,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/classroom-dee/codingProblems/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -137,6 +140,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/classroom-dee/codingProblems/tree/master/0146-lru-cache) |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0460-lfu-cache](https://github.com/classroom-dee/codingProblems/tree/master/0460-lfu-cache) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/classroom-dee/codingProblems/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
@@ -173,13 +177,14 @@
 ## Data Stream
 |  |
 | ------- |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/classroom-dee/codingProblems/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
 ## Trie
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
-## AhoÃ¢ÂÂCorasick Algorithm
+## AhoÃÂ¢ÃÂÃÂCorasick Algorithm
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
@@ -187,4 +192,8 @@
 |  |
 | ------- |
 | [3702-maximum-subarray-with-equal-products](https://github.com/classroom-dee/codingProblems/tree/master/3702-maximum-subarray-with-equal-products) |
+## Ordered Set
+|  |
+| ------- |
+| [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
 <!---LeetCode Topics End-->

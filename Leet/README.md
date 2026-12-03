@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/classroom-dee/codingProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/classroom-dee/codingProblems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/classroom-dee/codingProblems/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/classroom-dee/codingProblems/tree/master/3702-maximum-subarray-with-equal-products) |
@@ -44,6 +45,7 @@
 ## Array
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/classroom-dee/codingProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/classroom-dee/codingProblems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/classroom-dee/codingProblems/tree/master/1486-find-the-distance-value-between-two-arrays) |
@@ -87,6 +89,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/classroom-dee/codingProblems/tree/master/0146-lru-cache) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0380-insert-delete-getrandom-o1](https://github.com/classroom-dee/codingProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0460-lfu-cache](https://github.com/classroom-dee/codingProblems/tree/master/0460-lfu-cache) |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/classroom-dee/codingProblems/tree/master/3163-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
@@ -141,6 +144,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/classroom-dee/codingProblems/tree/master/0146-lru-cache) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0380-insert-delete-getrandom-o1](https://github.com/classroom-dee/codingProblems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0460-lfu-cache](https://github.com/classroom-dee/codingProblems/tree/master/0460-lfu-cache) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/classroom-dee/codingProblems/tree/master/0789-kth-largest-element-in-a-stream) |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
@@ -184,7 +188,7 @@
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
-## AhoÃÂ¢ÃÂÃÂCorasick Algorithm
+## AhoÃÂÃÂ¢ÃÂÃÂÃÂÃÂCorasick Algorithm
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
@@ -196,4 +200,8 @@
 |  |
 | ------- |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/classroom-dee/codingProblems/tree/master/0352-data-stream-as-disjoint-intervals) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/classroom-dee/codingProblems/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->

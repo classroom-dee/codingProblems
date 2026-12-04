@@ -67,6 +67,7 @@
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/classroom-dee/codingProblems/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/classroom-dee/codingProblems/tree/master/2243-check-if-all-as-appears-before-all-bs) |
+| [4264-first-matching-character-from-both-ends](https://github.com/classroom-dee/codingProblems/tree/master/4264-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -157,6 +158,7 @@
 |  |
 | ------- |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/classroom-dee/codingProblems/tree/master/1486-find-the-distance-value-between-two-arrays) |
+| [4264-first-matching-character-from-both-ends](https://github.com/classroom-dee/codingProblems/tree/master/4264-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -188,7 +190,7 @@
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
-## AhoÃÂÃÂ¢ÃÂÃÂÃÂÃÂCorasick Algorithm
+## AhoÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂCorasick Algorithm
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |

@@ -41,6 +41,7 @@
 | [0619-biggest-single-number](https://github.com/classroom-dee/codingProblems/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/classroom-dee/codingProblems/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/classroom-dee/codingProblems/tree/master/0626-exchange-seats) |
+| [0627-swap-sex-of-employees](https://github.com/classroom-dee/codingProblems/tree/master/0627-swap-sex-of-employees) |
 | [1182-game-play-analysis-iv](https://github.com/classroom-dee/codingProblems/tree/master/1182-game-play-analysis-iv) |
 ## Array
 |  |
@@ -190,7 +191,7 @@
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
-## AhoÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂCorasick Algorithm
+## AhoÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂCorasick Algorithm
 |  |
 | ------- |
 | [1097-stream-of-characters](https://github.com/classroom-dee/codingProblems/tree/master/1097-stream-of-characters) |
